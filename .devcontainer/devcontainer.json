@@ -1,0 +1,20 @@
+{
+  "name": "Dagster-Python-Dev",
+  "dockerComposeFile": ["../docker-compose.yml"],
+  "service": "dagster_webserver", 
+  "workspaceFolder": "/opt/dagster/app",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",              // Suporte a Python
+        "ms-python.vscode-pylint",       // Linting
+        "dagster.dagster-vscode"         // Extensão oficial do Dagster
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python",
+        "python.terminal.activateEnvInSelectedTerminal": true
+      }
+    }
+  },
+  "remoteUser": "root"
+}

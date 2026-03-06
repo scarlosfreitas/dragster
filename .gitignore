@@ -32,7 +32,8 @@ chromedriver.log
 # VS Code & DevContainer
 .vscode/
 !.vscode/extensions.json
-.devcontainer/
+# .devcontainer/
+
 # Se você quiser que as configurações do devcontainer subam para o time, 
 # comente a linha acima com #
 
