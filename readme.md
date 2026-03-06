@@ -10,3 +10,5 @@ docker compose up --build
 
 git config --global user.email "scarlosfreitas@gmail.com"
 git config --global user.name "Carlos Freitas"
+
+uv add --dev pandas jupyter ipykernel

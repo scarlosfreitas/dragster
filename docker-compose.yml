@@ -13,6 +13,8 @@ services:
       - "3000:3000"
     environment:
       - DAGSTER_HOME=/opt/dagster/app
+    env_file:
+      - .env
 
   # Agendador (necessário para rodar rotinas automáticas)
   dagster_daemon:
@@ -24,3 +26,5 @@ services:
       - .:/opt/dagster/app
     environment:
       - DAGSTER_HOME=/opt/dagster/app
+    env_file:
+      - .env
