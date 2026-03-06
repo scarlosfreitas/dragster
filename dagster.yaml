@@ -1,0 +1,6 @@
+# dagster.yaml
+# Configuração simplificada para persistência local em SQLite
+
+storage:
+  sqlite:
+    base_dir: /opt/dagster/app/data

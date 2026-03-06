@@ -1,0 +1,57 @@
+# --- Projeto Argus: Python & Dagster ---
+
+# Python (Byte-compiled / optimized)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv
+venv/
+env/
+.env
+*.spec
+
+# Dagster / Orquestração
+# Ignoramos a pasta data onde o SQLite reside, mas mantemos a pasta no Git se desejar
+# (Remova a barra se quiser ignorar apenas o conteúdo e não a pasta)
+data/*
+data/*.db
+data/*.db-journal
+data/*.wal
+storage/
+*.log
+
+# Selenium / Web Automation
+# Ignora logs de drivers e downloads temporários de automação
+ghostdriver.log
+geckodriver.log
+chromedriver.log
+/downloads/
+.web-drivers/
+
+# VS Code & DevContainer
+.vscode/
+!.vscode/extensions.json
+.devcontainer/
+# Se você quiser que as configurações do devcontainer subam para o time, 
+# comente a linha acima com #
+
+# Banco de Dados (Postgres/SQLite)
+*.sql
+*.dump
+*.sqlite
+# Se usar Docker para Postgres, ignore os dados brutos se mapeados localmente
+postgres_data/
+
+# Docker
+.docker/
+*.tar.gz
+
+# OS específicos
+.DS_Store
+Thumbs.db
+
+# Ferramentas de UX e Telemetria
+nux/
+.nux/
+.telemetry/
