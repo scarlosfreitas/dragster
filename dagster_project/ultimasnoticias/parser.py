@@ -26,6 +26,9 @@ class BaseParser:
             "dezembro": "December",
         }
 
+        # Corrige texto com dois dias
+        text_date = re.sub(r'^\d+\s+e\s+', '', text_date)
+
         # Substitui o mês em português pelo equivalente em inglês
         for pt, en in MONTHS.items():
             if pt in text_date:

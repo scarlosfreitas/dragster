@@ -50,9 +50,10 @@ def busca_gran(context) -> str:
             nav = Noticias(headless=True)
             
             logger.info(f"Busca noticias no Gran")
-            for uf in ['sp','mt','rn','pa','df','go','ce']:
+            for uf in ['sp','mt','pa','df','go','ce']: # 'rn',
                 logger.info(f"Busca novidades em GRAN {uf}")
                 nav.busca_novidade(fonte="gran", uf=uf, verbose=False)
+                print('Busca Gran {}'.format(uf))
 
         # Saída Capturada
         saida = f.getvalue()
@@ -145,7 +146,7 @@ def busca_cebraspe_novos(context, busca_cebraspe: str) -> str:
             nav = Noticias(headless=True)
             
             logger.info(f"Busca noticias no CEBRASPE Novos Concursos")
-            nav.busca_lista(fonte='cebraspe_novos',verbose=True)
+            nav.busca_lista(fonte='cebraspe_novos',verbose=False)
 
         # Saída Capturada
         saida = f.getvalue()
